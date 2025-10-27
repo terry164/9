@@ -1,0 +1,30 @@
+body {
+    margin: 0;
+    overflow: hidden; /* 隐藏滚动条 */
+    background-color: #000;
+}
+
+#fixed-number {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    color: white;
+    font-size: 24px;
+    font-family: Arial, sans-serif;
+    z-index: 10; /* 确保在最上层 */
+}
+
+#score-container {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    color: white;
+    font-size: 24px;
+    font-family: Arial, sans-serif;
+    z-index: 10;
+}
+
+#gameCanvas {
+    display: block;
+    /* 稍后在 JS 中设置宽高 */
+}
